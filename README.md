@@ -1,7 +1,7 @@
 <p align="center"><img src="logo.png" width="96" alt=""></p>
 <h1 align="center">Lodestone Launcher</h1>
 <p align="center">The Minecraft launcher that does more. Free for Windows 10 and 11.</p>
-<p align="center"><a href="https://lodestone-launcher.awwadmajd2012.workers.dev"><b>Website</b></a> · <a href="https://github.com/ZeroBitBinary/lodestone-launcher/releases/latest/download/Lodestone-Launcher-Setup.exe"><b>Download</b></a></p>
+<p align="center"><a href="https://lodestonelaunchermc.github.io"><b>Website</b></a> · <a href="https://github.com/ZeroBitBinary/lodestone-launcher/releases/latest/download/Lodestone-Launcher-Setup.exe"><b>Download</b></a></p>
 
 ![Lodestone Launcher](screenshot.jpg)
 
