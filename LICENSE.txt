@@ -1,0 +1,18 @@
+Lodestone Launcher
+Copyright (c) 2026 The Lodestone Launcher authors. All rights reserved.
+
+Lodestone Launcher is free to download and use. You may not sell it, or redistribute
+modified copies, without permission.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+Minecraft is a trademark of Mojang AB. You need to own Minecraft to play it.
+Lodestone downloads the game files from Mojang's servers; it does not include them.
+
+Third-party software included:
+- Electron (MIT License), Copyright (c) Electron contributors, and Chromium (see LICENSES.chromium.html)
+- adm-zip (MIT License), Copyright (c) 2012 Another-D-Mention Software and other contributors
